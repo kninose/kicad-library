@@ -55,46 +55,6 @@
 	)
 	(attr smd)
 	(fp_line
-		(start -7.5 -7.5)
-		(end 7.5 -7.5)
-		(stroke
-			(width 0.1)
-			(type default)
-		)
-		(layer "F.SilkS")
-		(uuid "9c6bc0e5-f4db-425a-9c94-30b47eec92e1")
-	)
-	(fp_line
-		(start -7.5 7.5)
-		(end -7.5 -7.5)
-		(stroke
-			(width 0.1)
-			(type default)
-		)
-		(layer "F.SilkS")
-		(uuid "6d4b1f00-f04d-4281-94dc-6bc2c45a8a19")
-	)
-	(fp_line
-		(start 7.5 -7.5)
-		(end 7.5 7.5)
-		(stroke
-			(width 0.1)
-			(type default)
-		)
-		(layer "F.SilkS")
-		(uuid "ec66cf25-53bd-4f10-8e82-3bfe60358c03")
-	)
-	(fp_line
-		(start 7.5 7.5)
-		(end -7.5 7.5)
-		(stroke
-			(width 0.1)
-			(type default)
-		)
-		(layer "F.SilkS")
-		(uuid "b642e0da-1522-43a8-bfc8-977fb5892103")
-	)
-	(fp_line
 		(start -9.5 -9.5)
 		(end -9.5 9.5)
 		(stroke
@@ -133,6 +93,46 @@
 		)
 		(layer "Dwgs.User")
 		(uuid "ac6a0785-5c72-401e-9721-4a625d7e5b5e")
+	)
+	(fp_line
+		(start -7.5 -7.5)
+		(end 7.5 -7.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9c6bc0e5-f4db-425a-9c94-30b47eec92e1")
+	)
+	(fp_line
+		(start -7.5 7.5)
+		(end -7.5 -7.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6d4b1f00-f04d-4281-94dc-6bc2c45a8a19")
+	)
+	(fp_line
+		(start 7.5 -7.5)
+		(end 7.5 7.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ec66cf25-53bd-4f10-8e82-3bfe60358c03")
+	)
+	(fp_line
+		(start 7.5 7.5)
+		(end -7.5 7.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b642e0da-1522-43a8-bfc8-977fb5892103")
 	)
 	(pad "" thru_hole circle
 		(at -5 5.15)
