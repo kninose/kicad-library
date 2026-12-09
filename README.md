@@ -1,1 +1,1 @@
-# KiCad-Library
+# kicad-library
